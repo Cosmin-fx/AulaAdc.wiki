@@ -81,10 +81,31 @@ print("ola, mundo)
 > >Citação Nivel 2
 > > >Citacão nivel 3
 
-| atrrib0 | atrrib1 |  atrrib1 |
-| ----------- | ----------- | - |
-| Header | Title | alg |
-| Paragraph | Text | alg |
+| atrrib0   | atrrib1  |  atrrib1  |
+| :---------| :--------: | :---------: |
+| Header    | Title    | alg       |
+| Paragraph | Text     | alg       |
 
-term
-: definition
+Algum termo
+: definiçao desse termo
+
+##Emojis
+
+- :thumbsup:
+- :smile:
+
+##Lista de Tarefas
+
+- [x] tarefa 1
+- [ ] tarefa 2
+- [ ] tarefa 3
+
+##Especifico para o github
+
+O github reconhece "alertas": 
+
+> [!Note]
+> Esta nota é importate
+
+> [!Important]
+> Esta nota é importate
