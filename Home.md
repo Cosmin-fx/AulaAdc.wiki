@@ -47,5 +47,10 @@ Isto é outro
 ``fonte de espaçamento fixo`` ola bom dia
 Links em markdown sao feitos em ``[texto] (link)``
 
-[Link para google] (https://google.pt)
-[x] todo
+- [Google Home] [Google]
+- [Univesidade] [1]
+
+![Link para google] (https://google.pt)
+
+[Google]: https://google.pt
+[1]: https://ualg.pt
