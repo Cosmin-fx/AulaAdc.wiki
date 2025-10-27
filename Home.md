@@ -45,12 +45,46 @@ Isto é outro
 - **~~ponto 3~~**
 
 ``fonte de espaçamento fixo`` ola bom dia
+
 Links em markdown sao feitos em ``[texto] (link)``
 
-- [Google Home] [Google]
-- [Univesidade] [1]
+- [Google Home][Google]
+- [Univesidade][1]
+- [Voltar acima] 
 
-![Link para google] (https://google.pt)
+[Link para google](https://google.com)
 
 [Google]: https://google.pt
 [1]: https://ualg.pt
+
+[Voltar acima]: #welcome-to-the-aulaadc-wiki
+
+
+##Codigo
+
+Pode ser escrito na mesma linha, escrevendo entre 
+
+```java
+public class teste{
+    public static void main(String[] args){
+        System.out.println("Isto é um teste");
+    }
+}
+```
+---
+```python
+print("ola, mundo)
+```
+---
+
+>Teste de citação
+> >Citação Nivel 2
+> > >Citacão nivel 3
+
+| atrrib0 | atrrib1 |  atrrib1 |
+| ----------- | ----------- | - |
+| Header | Title | alg |
+| Paragraph | Text | alg |
+
+term
+: definition
