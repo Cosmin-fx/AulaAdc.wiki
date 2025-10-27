@@ -1,35 +1,35 @@
 #Tabela de conteudos
 
-#LTIC
+# LTIC
 
-##TPPI
+## TPPI
 
-###***Info***
+### ***Info***
 - 1º ano/1ºSemestre
 - 5 ECTS
 
-###***Docente***
+### ***Docente***
 - Nome: AAAA
 - "E-mail":[a89983@ualg.pt](mailto:a89983@ualg.pt)
 
-###***Objectivos***
+### ***Objectivos***
 
 Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respeitantes à produção e publicação de informação.(...)
 
-##Programação
-###***Info***
+## Programação
+### ***Info***
 - 1º ano/1ºSemestre
 - 5 ECTS
 
-###***Docente***
+### ***Docente***
 - Nome: BBBN
 - "E-mail":[a89983@ualg.pt](mailto:a89983@ualg.pt)
 
-###***Objectivos***
+### ***Objectivos***
 
 Esta disciplina pretende introduzir os conceitos e tecnologias essenciais PROGRAMAÇÃO (...)
 
-###***Requisitos***
+### ***Requisitos***
 
 Saber compilar
 
@@ -40,18 +40,18 @@ int main(){
     return 1;
 }
 ```
-#LEEE
+# LEEE
 
-##Matemática
+## Matemática
 
-###***Info***
+### ***Info***
 - 1º ano/1ºSemestre
 - 5 ECTS
 
-###***Docente***
+### ***Docente***
 - Nome: BBBN
 - "E-mail":[a89983@ualg.pt](mailto:a89983@ualg.pt)
 
-###***Objectivos***
+### ***Objectivos***
 
 Esta disciplina pretende introduzir os conceitos e tecnologias essenciais PROGRAMAÇÃO (...)
